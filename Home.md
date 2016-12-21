@@ -7,3 +7,5 @@ Welcome to the ingestion wiki!
 * [WikiData](https://github.com/bpn1/ingestion/wiki/WikiData-Pipeline)
 
 # Documentation and Helpful Resources
+* [Troubleshooting](https://github.com/bpn1/ingestion/wiki/Troubleshooting)
+* [Helpful Commands](https://github.com/bpn1/ingestion/wiki/Helpful-Commands)
