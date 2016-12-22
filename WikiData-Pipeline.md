@@ -1,6 +1,9 @@
 # Structure
 WikiDataRDD -> TagEntities -> ResolveEntities -> DataLakeImport -> FindRelations
 
+# Source
+All relevant source files are located here: [WikiImport source](https://github.com/bpn1/ingestion/tree/master/WikiImport/src/main/scala)
+
 # Steps
 ## WikiDataRDD
 * Parse WikiData JSON dump
