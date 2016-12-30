@@ -7,6 +7,9 @@ Welcome to the ingestion wiki!
 * [WikiData](https://github.com/bpn1/ingestion/wiki/WikiData-Pipeline)
 * [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
 
+# Version Control
+* [Version Diffing](https://github.com/bpn1/ingestion/wiki/Version-Diffing)
+
 # Documentation and Helpful Resources
 * [Troubleshooting](https://github.com/bpn1/ingestion/wiki/Troubleshooting)
 * [Helpful Commands](https://github.com/bpn1/ingestion/wiki/Helpful-Commands)
