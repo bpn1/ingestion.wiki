@@ -8,6 +8,8 @@ Welcome to the ingestion wiki!
 * [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
 * [Deduplikation](https://github.com/bpn1/ingestion/wiki/Deduplikation)
 
+# Deduplikation
+
 # Version Control
 * [Version Diffing](https://github.com/bpn1/ingestion/wiki/Version-Diffing)
 
