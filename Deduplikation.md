@@ -25,5 +25,3 @@ Partitioning on different possible features
 * Ids
 * Industry
 * People
-
-# 
