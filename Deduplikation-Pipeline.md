@@ -1,12 +1,7 @@
 # Structure
-Import -> Data Scrumming -> Data enrichment -> Partitioning -> Similarity Measurements
+Data Scrumming -> Data enrichment -> Partitioning -> Similarity Measurements
 
 # Steps
-## Import
-* Import new Data in Cassandra
-* Implement `translateToSubject` method for the Data 
-* Translate Data to Subject using `abstract DataLakeImport`
-
 ## Data Scrumming
 Normalization of attributes
 * Currency
@@ -25,3 +20,6 @@ Partitioning on different possible features
 * Ids
 * Industry
 * People
+
+## Similarity Measurements
+* Pairwise comparing
