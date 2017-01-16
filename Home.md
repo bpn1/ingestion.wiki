@@ -6,7 +6,7 @@ Welcome to the ingestion wiki!
 # Pipelines
 * [WikiData](https://github.com/bpn1/ingestion/wiki/WikiData-Pipeline)
 * [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
-* [Deduplikation](https://github.com/bpn1/ingestion/wiki/Deduplikation)
+* [Deduplikation](https://github.com/bpn1/ingestion/wiki/Deduplikation-Pipeline)
 
 # Deduplikation
 
