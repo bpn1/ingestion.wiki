@@ -32,3 +32,6 @@ Von Odin starten: `/opt/start_cluster.sh`
 
 ### Jenkins Web Interface
 `http://bpn-odin:4321`
+
+### SBT Projekt bauen ohne Tests auszuführen
+`sbt 'set test in assembly := {}' clean assembly`
