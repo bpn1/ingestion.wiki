@@ -1,0 +1,3 @@
+wikidumps.wikidata
+wikidumps.wikipedia
+wikidumps.parsedwikipedia
