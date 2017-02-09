@@ -2,6 +2,11 @@
 
 `spark.sh (local|yarn) MainClass /path/to/MyApp-assembly-1.0.jar`
 
+#### Für das sopedu cluster
+`spark.sh (local|yarn) MainClass /path/to/MyApp-assembly-1.0.jar num_nodes_to_use`
+
+wobei `0 < num_nodes_to_use < 9`
+
 ### Applikation mit maximalen Ressourcen auf Spark ausführen
 
 `time spark-submit --class MainClass --master yarn --deploy-mode cluster --executor-cores 4 --executor-memory 11060M --conf spark.executor.instances=8 /path/to/MyApp-assembly-1.0.jar`
