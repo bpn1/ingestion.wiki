@@ -35,3 +35,19 @@ Von Odin starten: `/opt/start_cluster.sh`
 
 ### SBT Projekt bauen ohne Tests auszuführen
 `sbt 'set test in assembly := {}' clean assembly`
+
+### bpn-odin auf sopedu mounten
+`ssh <hpi username>@141.89.225.148 -fN -L 55555:172.20.21.10:22`
+
+`sshfs -p 55555 hadoop@localhost:</path/on/bpn-odin> /home/bp2016n1/bpn-odin`
+
+Mit dem Passwort von bpn-odin einloggen.
+
+### sopedu Links
+History Server: http://sopedu.hpi.uni-potsdam.de:18080/
+
+Cloudera Manager: http://sopedu.hpi.uni-potsdam.de:7180/
+
+Hadoop Interface: http://sopedu.hpi.uni-potsdam.de:8088/
+
+Zeppelin: http://sopedu.hpi.uni-potsdam.de:58080/
