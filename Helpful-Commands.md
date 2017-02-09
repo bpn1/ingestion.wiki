@@ -56,3 +56,5 @@ Cloudera Manager: http://sopedu.hpi.uni-potsdam.de:7180/
 Hadoop Interface: http://sopedu.hpi.uni-potsdam.de:8088/
 
 Zeppelin: http://sopedu.hpi.uni-potsdam.de:58080/
+
+HDFS Health: http://sopedu.hpi.uni-potsdam.de:50070
