@@ -29,9 +29,6 @@ Von Odin starten: `/opt/start_cluster.sh`
 ### Yarn/Hadoop Web Interface
 `http://bpn-odin:8088`
 
-### Airflow Web Interface
-`http://bpn-odin:8045`
-
 ### Luigi Web Interface
 `http://bpn-odin:8082`
 
