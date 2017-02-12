@@ -3,7 +3,7 @@
 `spark.sh (local|yarn) MainClass /path/to/MyApp-assembly-1.0.jar`
 
 #### Für das sopedu cluster
-`spark.sh (local|yarn) MainClass /path/to/MyApp-assembly-1.0.jar num_nodes_to_use`
+`spark.sh (local|yarn) MainClass num_nodes_to_use /path/to/MyApp-assembly-1.0.jar`
 
 wobei `0 < num_nodes_to_use < 9`
 
