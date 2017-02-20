@@ -45,6 +45,11 @@ Von Odin starten: `/opt/start_cluster.sh`
 
 Mit dem Passwort von bpn-odin einloggen.
 
+#### Ports
+sopedu -> bpn-odin: 55555
+
+fb13-bp2016n1 -> bpn-odin: 44444
+
 ### sopedu Links
 History Server: http://sopedu.hpi.uni-potsdam.de:18080/
 
