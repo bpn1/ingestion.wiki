@@ -1,6 +1,7 @@
 Welcome to the ingestion wiki!
 
 # Information
+* [Commit & PR Guidelines](https://github.com/bpn1/ingestion/wiki/Commit-&-PR-Guidelines)
 * [Versioning Scheme](https://github.com/bpn1/ingestion/wiki/Versioning-Scheme)
 
 # Pipelines
