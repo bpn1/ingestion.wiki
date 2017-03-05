@@ -3,6 +3,7 @@ Welcome to the ingestion wiki!
 # Information
 * [Commit & PR Guidelines](https://github.com/bpn1/ingestion/wiki/Commit-&-PR-Guidelines)
 * [Versioning Scheme](https://github.com/bpn1/ingestion/wiki/Versioning-Scheme)
+* [Cassandra Tables](https://github.com/bpn1/ingestion/wiki/Cassandra-Tables)
 
 # Pipelines
 * [WikiData](https://github.com/bpn1/ingestion/wiki/WikiData-Pipeline)
