@@ -2,7 +2,23 @@
 `wikidumps.wikidata`
 
 # Wikipedia
-`wikidumps.wikipedia`
+```
+wikidumps.wikipedia
+wikidumps.parsedwikipedia
+wikidumps.wikipediaaliases
+wikidumps.wikipediadocfreq
+wikidumps.wikipedialinks
+wikidumps.wikipediapages
+```
 
-# Parsed Wikipedia
-`wikidumps.parsedwikipedia`
+# DBPedia
+`wikidumps.dbpedia`
+
+# Subjects
+```
+datalake.subject
+datalake.subject_temp
+datalake.object
+datalake.version
+datalake.duplicatecandidates
+```
