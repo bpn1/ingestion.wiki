@@ -21,4 +21,5 @@ datalake.subject_temp
 datalake.object
 datalake.version
 datalake.duplicatecandidates
+datalake.stats
 ```
