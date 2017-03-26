@@ -1,10 +1,12 @@
 ### 1. Preparation
-Start `spark-shell` by importing your package.
+Start `spark-shell` by importing your package. For example:
+
 `spark-shell --jars jars/DataLakeImport-assembly-1.0.jar`
 
 ### 2. Import your package
 
 `import DataLake._`
+
 Your case classes are known from now on.
 
 ### 3. Import Libs, especially datastax.spark.connector 
