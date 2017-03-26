@@ -10,22 +10,8 @@ Start `spark-shell` by importing your package. For example:
 Your case classes are known from now on.
 
 ### 3. Import Libs, especially datastax.spark.connector 
-Start with `:paste`, paste all the following lines in and press `CTRL+D`.
 
-```import org.apache.spark
-import org.apache.spark._
-import org.apache.spark.SparkContext
-import org.apache.spark.SparkContext._
-import org.apache.spark.SparkConf
-import com.datastax.spark
-import com.datastax.spark._
-import com.datastax.spark.connector
-import com.datastax.spark.connector._
-import com.datastax.spark.connector.cql
-import com.datastax.spark.connector.cql._
-import com.datastax.spark.connector.cql.CassandraConnector
-import com.datastax.spark.connector.cql.CassandraConnector._ 
-```
+`import com.datastax.spark.connector._`
 
 ### 4- Query the table yo are seeking for
 `val subjects = sc.cassandraTable[Subject]("datalake","subject")`
