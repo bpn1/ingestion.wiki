@@ -21,7 +21,8 @@ import com.datastax.spark.connector._
 import com.datastax.spark.connector.cql
 import com.datastax.spark.connector.cql._
 import com.datastax.spark.connector.cql.CassandraConnector
-import com.datastax.spark.connector.cql.CassandraConnector._ ```
+import com.datastax.spark.connector.cql.CassandraConnector._ 
+```
 
 ### 4- Query the table yo are seeking for
 `val subjects = sc.cassandraTable[Subject]("datalake","subject")`
