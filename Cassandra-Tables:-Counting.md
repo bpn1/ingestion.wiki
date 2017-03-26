@@ -10,6 +10,7 @@ Start `spark-shell` by importing your package. For example:
 Your case classes are known from now on.
 
 ### 3. Import Libs, especially datastax.spark.connector 
+Start with `:paste`, paste all the following lines in and press `CTRL+D`.
 
 ```import org.apache.spark
 import org.apache.spark._
