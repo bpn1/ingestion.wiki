@@ -13,7 +13,7 @@ Your case classes are known from now on.
 
 `import com.datastax.spark.connector._`
 
-### 4. Query the table yo are seeking for
+### 4. Query the table you are seeking for
 `val subjects = sc.cassandraTable[Subject]("datalake","subject")`
 
 ### 5. Count the elements within
