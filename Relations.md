@@ -1,2 +1,2 @@
 **-isDuplicate**
-confindence [0.0 .. 1.0]
+confidence [0.0 .. 1.0]
