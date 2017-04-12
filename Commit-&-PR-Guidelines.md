@@ -2,7 +2,7 @@
 - run `sbt test` and ensure all tests are succeeding
 - run `sbt scalastyle` and ensure you don't violate any rules
 - reference the issue you are working on in your commit message
-  - e.g. `Refs #1234: adds implementation of algorithm abc`
+  - e.g. `Refs #1234: Add implementation of algorithm abc`
 
 # Create a Pull Request
 - merge master into your branch and resolve any merge conflicts
