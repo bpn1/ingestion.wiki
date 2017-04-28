@@ -1,4 +1,4 @@
-Welcome to the ingestion wiki!
+Welcome to the Ingestion wiki!
 
 # Information
 * [Commit & PR Guidelines](https://github.com/bpn1/ingestion/wiki/Commit-&-PR-Guidelines)
@@ -8,6 +8,7 @@ Welcome to the ingestion wiki!
 # Pipelines
 * [WikiData](https://github.com/bpn1/ingestion/wiki/WikiData-Pipeline)
 * [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
+* [Textmining](https://github.com/bpn1/ingestion/wiki/Textmining)
 * [Deduplikation](https://github.com/bpn1/ingestion/wiki/Deduplikation-Pipeline)
 
 # Deduplikation
