@@ -8,7 +8,7 @@ Die `<filename>.crc` Datei im lokalen Dateisystem löschen.
 * Bei einem shuffle-Operator (z.B. `groupBy`, `reduceBy`, `repartition`) den numPartitions-Parameter angeben/ vergrößern
   * => Mehr Partitionen => bessere Parallelisierung, bessere Speicheraufteilung
   * Anzahl der Partitionen kann via .numPartitions ausgelesen werden
-* `--executor-memory 11060M` als Parameter für `spark-submit` angeben
+* `--executor-memory 19G` als Parameter für `spark-submit` angeben
 * `--conf spark.storage.memoryFraction=0.4` als Parameter (verringert den fürs Programm zur Verfügung stehenden Arbeitsspeicher, erhöht Cachespeicher)
 
 # `cqlsh` verbindet sich nicht
