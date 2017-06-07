@@ -28,4 +28,5 @@ Delete file `metastore_db/dbex.lck` in the current directory.
 
 # Cassandra Timeout
 https://github.com/bpn1/ingestion/issues/427
+
 `--conf spark.cassandra.output.throughput_mb_per_sec=0.4` works for 23 executors.
