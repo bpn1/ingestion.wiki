@@ -27,5 +27,5 @@ java.sql.SQLException: A read-only user or a user in a read-only database is not
 Delete file `metastore_db/dbex.lck` in the current directory.
 
 # Cassandra Timeout
-`#427`
+https://github.com/bpn1/ingestion/issues/427
 --conf spark.cassandra.output.throughput_mb_per_sec=0.4 works for 23 executors.
