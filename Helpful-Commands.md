@@ -17,25 +17,14 @@ http://sopedu.hpi.uni-potsdam.de:18080/
 http://sopedu.hpi.uni-potsdam.de:8088/
 
 ### Jenkins Web Interface
-[http://bpn-odin:4321](http://bpn-odin:4321)
+https://hpi.de/naumann/sites/ingestion/jenkins/
 
 ### Luigi Web Interface (currently not in use)
-`http://bpn-odin:8082`
+https://hpi.de/naumann/sites/ingestion/luigi/
 
 ### Check Yarn logs of your application
 `yarn logs -applicationId <application ID>`
   - you get the application ID from the Hadoop Web Interface
-
-### Build SBT project without running tests
-`sbt 'set test in assembly := {}' clean assembly`
-
-### 
-
-
-#### Ports
-sopedu -> bpn-odin: 55555
-
-fb13-bp2016n1 -> bpn-odin: 44444
 
 ### other sopedu links
 Zeppelin: http://sopedu.hpi.uni-potsdam.de:58080/
