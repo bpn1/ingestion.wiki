@@ -1,8 +1,5 @@
 ### Execute application on Spark with script
-```
-spark.sh (local|yarn) MainClass num_nodes_to_use /path/to/MyApp-assembly-1.0.jar
-with 0 < num_nodes_to_use < 9
-```
+Use `spark.sh -h` for the help.
 
 ### Check cluster status (Cloudera Manager)
 http://sopedu.hpi.uni-potsdam.de:7180/
