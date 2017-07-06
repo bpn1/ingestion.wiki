@@ -8,7 +8,7 @@ Welcome to the Ingestion wiki!
 # Pipelines
 * [WikiData](https://github.com/bpn1/ingestion/wiki/WikiData-Pipeline)
 * [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
-* [Text mining](https://github.com/bpn1/ingestion/wiki/Textmining)
+* [Textmining](https://github.com/bpn1/ingestion/wiki/Textmining)
 * [Deduplication](https://github.com/bpn1/ingestion/wiki/Deduplikation-Pipeline)
 
 # Deduplication
