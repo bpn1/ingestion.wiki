@@ -31,9 +31,11 @@ This is the CQL command used to create the `version` UDT:
 The `version` table is used to identify the latest version of the datalake and can be used in the curation interface to display a history of processes that were run in the past.
 
 This is the CQL command used to create the `version` table:
+```
 	create table datalake.version(
 		version timeuuid primary key,
 		timestamp timestamp,
 		datasources list<text>,
 		program text
 	);
+```
