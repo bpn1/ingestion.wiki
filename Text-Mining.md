@@ -7,6 +7,8 @@
 ## Preprocessing
 ![](todo)
 
+<br></br>
+
 
 ### Wikipedia import
 **WikipediaImport**
@@ -14,6 +16,8 @@ parses Wikipedia XML dump to Wikipedia Entries.
 
 **TextParser**
 parses all Wikipedia articles from Wikimarkup to raw text and extracts its links.
+
+<br></br>
 
 
 ### Wikidata import
@@ -32,6 +36,8 @@ translates Wikidata entities into Subjects and writes them into a staging table.
 **FindRelations**
 finds Wikidata relations between subjects, translates the Wikidata ID relations into Subject UUID relations and replaces the Wikidata IDs with their names.
 
+<br></br>
+
 
 ### Link analysis
 **LinkCleaner**
@@ -42,6 +48,8 @@ resolves all redirects for each ParsedWikipediaEntry by replacing them with the 
 
 **LinkAnalysis**
 groups link Aliases by page names and vice versa.
+
+<br></br>
 
 
 ### Alias analysis
@@ -63,12 +71,17 @@ extends Wikipedia articles with links of occurrences of aliases that were previo
 **AliasCounter**
 counts Alias occurrences and merges them into previously extracted Aliases with their corresponding pages.
 
+<br></br>
+
+
 ### Context analysis
 **DocumentFrequencyCounter**
 counts document frequencies over all articles.
 
 **TermFrequencyCounter**
 enriches articles with the term frequencies of the whole article (called context) and the term frequencies for all link contexts (called link contexts).
+
+<br></br>
 
 
 ### Feature extraction
@@ -78,10 +91,15 @@ calculates cosine similarity (context score) for every pair of link alias and pa
 **SecondOrderFeatureGenerator**
 enriches page scores and cosine similarities of given FeatureEntries with their respective second order feature values.
 
+<br></br>
+
 
 ## Classifier training
 **ClassifierTraining**
 trains a random forest classifier model with FeatureEntries and evaluates it using precision, recall and f-score.
+
+<br></br>
+
 
 ## Named entity linking
 **WikipediaReduction**
@@ -95,6 +113,9 @@ classifies the trie aliases found in Articles by the ArticleTrieSearch and write
 
 **HtmlGenerator**
 generates HTML from found links to named entities and their corresponding raw articles.
+
+<br></br>
+
 
 ## Relation Extraction
 **RelationSentenceParser**
