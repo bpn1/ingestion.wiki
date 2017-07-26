@@ -1,24 +1,24 @@
-# Upload in HDFS schlägt fehl
-## Checksum Exception beim Hochladen einer Datei
-Die `<filename>.crc` Datei im lokalen Dateisystem löschen.
+# Upload to HDFS fails
+## Checksum Exception when uploading a file
+Delete `<filename>.crc` in the local file system.
 
 
-# Spark-Programm stürzt aufgrund von Speichermangel ab
-* .cache bei Eingabedatei entfernen
-* Bei einem shuffle-Operator (z.B. `groupBy`, `reduceBy`, `repartition`) den numPartitions-Parameter angeben/ vergrößern
-  * => Mehr Partitionen => bessere Parallelisierung, bessere Speicheraufteilung
-  * Anzahl der Partitionen kann via .numPartitions ausgelesen werden
-* `--executor-memory 19G` als Parameter für `spark-submit` angeben
-* `--conf spark.storage.memoryFraction=0.4` als Parameter (verringert den fürs Programm zur Verfügung stehenden Arbeitsspeicher, erhöht Cachespeicher)
+# Spark program crashes due to lack of memory
+* Remove `.cache` from input file
+* When using a shuffle operatur (e.g., `groupBy`, `reduceBy`, `repartition`), specify / increase the `numPartitions` parameter.
+  * More partitions => better parallelization, better memory partitioning
+  * Number of partitions can be read via `.numPartitions`
+* Add `--executor-memory 19G` as a parameter for `spark-submit` or `-e 19` as parameter for `spark.sh`.
+* Add `--conf spark.storage.memoryFraction=0.4` as parameter for `spark-submit` (decreases the available main memory, increases the cache memory)
 
-# `cqlsh` verbindet sich nicht
-* Host-Name als erstes Argument angeben: `cqlsh odin01`
-* User-Name angeben: `cqlsh odin01 -u bp2016n1`
+# `cqlsh` does not connect
+* Specify host name as first argument: `cqlsh odin01`
+* Specify user name: `cqlsh odin01 -u bp2016n1`
 
-# Logs anschauen
+# View logs
 `yarn logs -applicationId <applicationId>`
 
-# Spark-Shell kann sich nicht verbinden
+# Spark Shell does not connect
 Error:
 ```
 17/03/31 13:15:03 ERROR bonecp.PoolWatchThread: Error in trying to obtain a connection. Retrying in 7000ms
@@ -29,4 +29,4 @@ Delete file `metastore_db/dbex.lck` in the current directory.
 # Cassandra Timeout
 https://github.com/bpn1/ingestion/issues/427
 
-`--conf spark.cassandra.output.throughput_mb_per_sec=0.4` works for 23 executors.
+Add `--conf spark.cassandra.output.throughput_mb_per_sec=0.4` as a parameter for `spark-submit` (works for 23 executors). If the error still occurs, decrease the value, otherwise you may increase it to accelerate the execution.
