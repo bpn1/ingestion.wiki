@@ -12,29 +12,29 @@
 
 ### Wikipedia import
 **WikipediaImport**
-parses Wikipedia XML dump to Wikipedia Entries.
+parses Wikipedia XML dump to `WikipediaEntries`.
 
 **TextParser**
-parses all Wikipedia articles from Wikimarkup to raw text and extracts its links.
+parses all Wikipedia articles from wikitext to raw text and extracts its links.
 
 <br></br>
 
 
 ### Wikidata import
 **WikidataImport**
-parses the Wikidata JSON dump into Wikidata entities and imports them into the Cassandra.
+parses each article from the Wikidata JSON dump into a `WikidataEntity` and imports it into the Cassandra.
 
 **TagEntities**
-builds the subclass hierarchy of selected Wikidata classes and tags every Wikidata entity, that is an instance of one of the subclasses, with the top level class.
+builds the subclass hierarchy of selected Wikidata classes and tags every `WikidataEntity` that is an instance of one of the subclasses with the top level class.
 
 **ResolveEntities**
-resolves the Wikidata IDs in the properties of each Wikidata entity. Entities labeled with an instancetype in the TagEntities job are not resolved.
+resolves the Wikidata IDs in the properties of each `WikidataEntity`. Entities labeled with an instancetype in the `TagEntities` job are not resolved.
 
 **WikidataDataLakeImport**
-translates Wikidata entities into Subjects and writes them into a staging table.
+translates each `WikidataEntity` into a `Subject` and writes it into a staging table.
 
 **FindRelations**
-finds Wikidata relations between subjects, translates the Wikidata ID relations into Subject UUID relations and replaces the Wikidata IDs with their names.
+finds Wikidata relations between `Subjects`, translates the Wikidata ID relations intoa `Subject` UUID relations and replaces the Wikidata IDs with their names.
 
 <br></br>
 
@@ -44,20 +44,20 @@ finds Wikidata relations between subjects, translates the Wikidata ID relations 
 removes dead links that do not point to an existing page.
 
 **RedirectResolver**
-resolves all redirects for each ParsedWikipediaEntry by replacing them with the pages they point to and writing the redirects to a cassandra table.
+resolves all redirects for each `ParsedWikipediaEntry` by replacing them with the pages they point to and writing the redirects to a cassandra table.
 
 **LinkAnalysis**
-groups link Aliases by page names and vice versa.
+groups `Aliases` of `Links` by page names and vice versa.
 
 <br></br>
 
 
 ### Alias analysis
 **CompanyLinkFilter**
-removes all Wikipedia links with an alias that never points to a company.
+removes all Wikipedia `Links` with an alias that never points to a company.
 
 **ReducedLinkAnalysis**
-groups the links once on the aliases and once on the pages, removes dead links (no corresponding page) and saves them to the reduced links columns.
+groups the `Links` once on the aliases and once on the pages, removes dead links (no corresponding page) and saves them to the reduced links columns.
 
 **LocalTrieBuilder**
 creates a token based trie of a given list of aliases and serializes it to the filesystem.
@@ -66,30 +66,30 @@ creates a token based trie of a given list of aliases and serializes it to the f
 finds all occurrences of the aliases in the given trie in all Wikipedia articles and writes them to the foundaliases column.
 
 **LinkExtender**
-extends Wikipedia articles with links of occurrences of aliases that were previously linked in the same article.
+extends Wikipedia articles with `Links` of occurrences of aliases that were previously linked in the same article.
 
 **AliasCounter**
-counts Alias occurrences and merges them into previously extracted Aliases with their corresponding pages.
+counts `Alias` occurrences and merges them into previously extracted `Aliases` with their corresponding pages.
 
 <br></br>
 
 
 ### Context analysis
 **DocumentFrequencyCounter**
-counts document frequencies over all articles.
+counts `DocumentFrequencies` over all articles.
 
 **TermFrequencyCounter**
-enriches articles with the term frequencies of the whole article (called context) and the term frequencies for all link contexts (called link contexts).
+enriches each `ParsedWikipediaEntry` with the term frequencies of the whole article (called context) and the term frequencies for all link contexts (called link contexts).
 
 <br></br>
 
 
 ### Feature extraction
 **CosineContextComparator**
-calculates cosine similarity (context score) for every pair of link alias and page it may refer to. It combines it with the links score and entity score, which leads to a FeatureEntry.
+calculates the cosine similarity (context score) for each pair of `Link` alias and page it may refer to. It combines it with the links score and entity score, which leads to the respective `FeatureEntry`.
 
 **SecondOrderFeatureGenerator**
-enriches page scores and cosine similarities of given FeatureEntries with their respective second order feature values.
+enriches page scores and cosine similarities of given `FeatureEntries` with their respective second order feature values.
 
 <br></br>
 
