@@ -1,7 +1,7 @@
 The import of a structured data source consist of three distinct steps.
 
-1. Normalization
-2. Duplicate Detection
-3. Data Merging
+1. [Normalization](https://github.com/bpn1/ingestion/wiki/Normalization)
+2. [Duplicate Detection](https://github.com/bpn1/ingestion/wiki/Duplicate-Detection)
+3. [Data Merging](https://github.com/bpn1/ingestion/wiki/Data-Merging)
 
 The result of the successive execution of all steps is then written to the 'subject' Table.
