@@ -39,8 +39,8 @@ Add `--conf spark.cassandra.output.throughput_mb_per_sec=0.4` as a parameter for
 https://stackoverflow.com/a/20362056
 
 
+
+
 # IntelliJ IDEA misconfiguration
 `java.lang.NoClassDefFoundError: org/apache/spark/SparkContext` or `org.apache.spark.SparkException: A master URL must be set in your configuration`
 Delete the `.idea` folder in the project directory.
-
-# IntelliJ IDEA
