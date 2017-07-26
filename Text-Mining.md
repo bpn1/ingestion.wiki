@@ -1,16 +1,16 @@
 [Pipeline at Google Slides](https://docs.google.com/presentation/d/1KhNmbFrYCKe223mJjRMIJJ_CJPJX4Gk8sWdWcUwPlT4/edit?usp=sharing)
 
-# Jobs
+These page describes the jobs that constitute the text mining pipeline.
 
-## Overview
+# Overview
 
-## Preprocessing
+# Preprocessing
 ![](todo)
 
 <br></br>
 
 
-### Wikipedia import
+## Wikipedia import
 **WikipediaImport**
 parses Wikipedia XML dump to `WikipediaEntries`.
 
@@ -20,7 +20,7 @@ parses all Wikipedia articles from wikitext to raw text and extracts its links.
 <br></br>
 
 
-### Wikidata import
+## Wikidata import
 **WikidataImport**
 parses each article from the Wikidata JSON dump into a `WikidataEntity` and imports it into the Cassandra.
 
@@ -39,7 +39,7 @@ finds Wikidata relations between `Subjects`, translates the Wikidata ID relation
 <br></br>
 
 
-### Link analysis
+## Link analysis
 **LinkCleaner**
 removes dead links that do not point to an existing page.
 
@@ -52,7 +52,7 @@ groups `Aliases` of `Links` by page names and vice versa.
 <br></br>
 
 
-### Alias analysis
+## Alias analysis
 **CompanyLinkFilter**
 removes all Wikipedia `Links` with an alias that never points to a company.
 
@@ -74,7 +74,7 @@ counts `Alias` occurrences and merges them into previously extracted `Aliases` w
 <br></br>
 
 
-### Context analysis
+## Context analysis
 **DocumentFrequencyCounter**
 counts `DocumentFrequencies` over all articles.
 
@@ -84,24 +84,27 @@ enriches each `ParsedWikipediaEntry` with the term frequencies of the whole arti
 <br></br>
 
 
-### Feature extraction
+## Feature extraction
 **CosineContextComparator**
 calculates the cosine similarity (context score) for each pair of `Link` alias and page it may refer to. It combines it with the links score and entity score, which leads to the respective `FeatureEntry`.
 
 **SecondOrderFeatureGenerator**
 enriches page scores and cosine similarities of given `FeatureEntries` with their respective second order feature values.
 
+**TfidfProfiler**
+compares the performance of the context extraction and tf-idf computation of the Ingestion project with the implementation in the Spark MLlib. (This is just for evaluation and no necessary part of the pipeline.)
+
 <br></br>
 
 
-## Classifier training
+# Classifier training
 **ClassifierTraining**
 trains a `RandomForestModel` with `FeatureEntries` and evaluates it in terms of precision, recall and f-score.
 
 <br></br>
 
 
-## Named entity linking
+# Named entity linking
 **WikipediaReduction**
 reduces each `ParsedWikipediaEntry` to its relevant attributes for NEL.
 
@@ -117,7 +120,7 @@ generates HTML from found links to named entities and their corresponding raw ar
 <br></br>
 
 
-## Relation Extraction
+# Relation Extraction
 **RelationSentenceParser**
 parses all `Sentences` with at least two entities from each Wikipedia article and writes them to the Cassandra.
 
