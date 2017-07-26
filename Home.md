@@ -1,7 +1,7 @@
 Welcome to the Ingestion wiki!
 
 # General information
-* [Quick Intro](https://github.com/bpn1/ingestion/wiki/Quick-Intro)
+* [Quick Intro (Bachelorpodium)](https://github.com/bpn1/ingestion/wiki/Quick-Intro-(Bachelorpodium))
 * [Commit & PR Guidelines](https://github.com/bpn1/ingestion/wiki/Commit-&-PR-Guidelines)
 * [Versioning Scheme](https://github.com/bpn1/ingestion/wiki/Versioning-Scheme)
 * [Cassandra Tables](https://github.com/bpn1/ingestion/wiki/Cassandra-Tables)
