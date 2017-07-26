@@ -1,8 +1,8 @@
-[Pipeline at Google Slides](https://docs.google.com/presentation/d/1KhNmbFrYCKe223mJjRMIJJ_CJPJX4Gk8sWdWcUwPlT4/edit?usp=sharing)
-
-These page describes the jobs that constitute the text mining pipeline.
+This page describes the jobs that constitute the text mining pipeline.
 
 # Overview
+[Pipeline at Google Slides](https://docs.google.com/presentation/d/1KhNmbFrYCKe223mJjRMIJJ_CJPJX4Gk8sWdWcUwPlT4/edit?usp=sharing)
+
 
 # Preprocessing
 ![](todo)
