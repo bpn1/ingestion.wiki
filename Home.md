@@ -6,12 +6,8 @@ Welcome to the Ingestion wiki!
 * [Cassandra Tables](https://github.com/bpn1/ingestion/wiki/Cassandra-Tables)
 
 # Pipelines
-* [WikiData](https://github.com/bpn1/ingestion/wiki/WikiData-Pipeline)
-* [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
+* [Structured Data Import](https://github.com/bpn1/ingestion/wiki/Structured-Data-Import)
 * [Textmining](https://github.com/bpn1/ingestion/wiki/Textmining)
-* [Deduplication](https://github.com/bpn1/ingestion/wiki/Deduplikation-Pipeline)
-
-# Deduplication
 
 # Version Control
 * [Version Diffing](https://github.com/bpn1/ingestion/wiki/Version-Diffing)
