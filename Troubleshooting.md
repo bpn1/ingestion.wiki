@@ -47,5 +47,18 @@ https://stackoverflow.com/a/20362056
 <br><br>
 
 # IntelliJ IDEA misconfiguration
-`java.lang.NoClassDefFoundError: org/apache/spark/SparkContext` or `org.apache.spark.SparkException: A master URL must be set in your configuration`
+## `java.lang.NoClassDefFoundError: org/apache/spark/SparkContext` or `org.apache.spark.SparkException: A master URL must be set in your configuration`
 Delete the `.idea` folder in the project directory.
+
+## Scalatest tests do not start
+In the `build.sbt`, replace
+`"com.holdenkarau" % "spark-testing-base_2.11" % "2.1.0_0.6.0" % "provided",`
+with
+```
+"com.holdenkarau" % "spark-testing-base_2.11" % "2.1.0_0.6.0" % "test" excludeAll(
+	ExclusionRule(organization = "org.scalacheck"),
+	ExclusionRule(organization = "org.scalactic"),
+	ExclusionRule(organization = "org.scalatest")
+),
+```
+Refresh the settings locally, then reset the `build.sbt` without refreshing. For a reference, see https://github.com/holdenk/spark-testing-base/issues/170.
