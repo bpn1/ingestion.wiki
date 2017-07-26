@@ -1,3 +1,5 @@
+This page explains how to use the Spark Shell by taking the example of counting elements in a Cassandra table.
+
 ### 1. Preparation
 Start `spark-shell` by importing your package. For example:
 
