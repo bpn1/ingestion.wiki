@@ -8,7 +8,7 @@ Welcome to the Ingestion wiki!
 
 # Pipelines
 * [Structured Data Import](https://github.com/bpn1/ingestion/wiki/Structured-Data-Import)
-* [Textmining](https://github.com/bpn1/ingestion/wiki/Textmining)
+* [Text Mining](https://github.com/bpn1/ingestion/wiki/Text-Mining)
 
 # Version Control
 * [Version Diffing](https://github.com/bpn1/ingestion/wiki/Version-Diffing)
