@@ -57,13 +57,13 @@ groups `Aliases` of `Links` by page names and vice versa.
 removes all Wikipedia `Links` with an alias that never points to a company.
 
 **ReducedLinkAnalysis**
-groups the `Links` once on the aliases and once on the pages, removes dead links (no corresponding page) and saves them to the reduced links columns.
+groups the `Links` once on the aliases and once on the pages and saves them to the columns for reduced links.
 
 **LocalTrieBuilder**
 creates a token based trie of a given list of aliases and serializes it to the filesystem.
 
 **AliasTrieSearch**
-finds all occurrences of the aliases in the given trie in all Wikipedia articles and writes them to the foundaliases column.
+finds all occurrences of the aliases in the given trie in all Wikipedia articles and writes them to the `foundaliases` column.
 
 **LinkExtender**
 extends Wikipedia articles with `Links` of occurrences of aliases that were previously linked in the same article.
@@ -109,7 +109,7 @@ reduces each `ParsedWikipediaArticle` to its relevant attributes for NEL.
 finds `TrieAliases` in `TrieAliasArticles` and writes them back to the same table.
 
 **TextNEL**
-classifies the `TrieAliases` found in `TrieAliasArticles` by the `ArticleTrieSearch` and writes the positives as `foundentities` back to the same table.
+classifies the `TrieAliases` found in `TrieAliasArticles` by the `ArticleTrieSearch` and writes the positives into the `foundentities` column back to the same table.
 
 **HtmlGenerator**
 generates HTML from found links to named entities and their corresponding raw articles.
