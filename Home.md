@@ -17,6 +17,6 @@
 * [Milestones](https://docs.google.com/presentation/d/10UUHQUk7ZlXE_8ya2SqwfEgL0Ut3JdH3uxNNbJ5Ho9g/edit?usp=sharing)
 
 # How-tos
-* [Troubleshooting](https://github.com/bpn1/ingestion/wiki/Troubleshooting)
 * [Helpful Commands](https://github.com/bpn1/ingestion/wiki/Helpful-Commands)
 * [Spark Shell](https://github.com/bpn1/ingestion/wiki/Spark-Shell)
+* [Troubleshooting](https://github.com/bpn1/ingestion/wiki/Troubleshooting)
