@@ -1,11 +1,11 @@
 The Wikdata pipeline describes the import of structured data from Wikidata. The import follows the guidelines of the [Structured Data Import](https://github.com/bpn1/ingestion/wiki/Structured-Data-Import). All relevant Jobs are provided below. Notice it is assumed that Implisense is already imported.
 
 # Steps
-1. [WikiDataRDD](##WikiDataRDD)
-2. [TagEntities](##TagEntities)
-3. [ResolveEntities](##ResolveEntities)
-4. [DataLakeImport](##DataLakeImport)
-5. [FindRelations](##FindRelations)
+1. [WikiDataRDD](#WikiDataRDD)
+2. [TagEntities](#TagEntities)
+3. [ResolveEntities](#ResolveEntities)
+4. [DataLakeImport](#DataLakeImport)
+5. [FindRelations](#FindRelations)
 
 # Source
 All relevant source files are located here: [WikiImport source](https://github.com/bpn1/ingestion/tree/master/WikiImport/src/main/scala)
