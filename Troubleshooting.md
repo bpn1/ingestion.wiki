@@ -1,6 +1,7 @@
 # Checksum Exception when uploading a file to HDFS
 Delete `<filename>.crc` in the local file system.
 
+$~$
 
 # Spark program crashes due to lack of memory
 * Remove `.cache` from input file
@@ -10,15 +11,18 @@ Delete `<filename>.crc` in the local file system.
 * Add `--executor-memory 19G` as a parameter for `spark-submit` or `-e 19` as parameter for `spark.sh`.
 * Add `--conf spark.storage.memoryFraction=0.4` as parameter for `spark-submit` (decreases the available main memory, increases the cache memory)
 
+$~$
 
 # `cqlsh` does not connect
 * Specify host name as first argument: `cqlsh odin01`
 * Specify user name: `cqlsh odin01 -u bp2016n1`
 
+$~$
 
 # View logs
 `yarn logs -applicationId <applicationId>`
 
+$~$
 
 # Spark Shell does not connect
 Error:
@@ -28,18 +32,19 @@ java.sql.SQLException: A read-only user or a user in a read-only database is not
 ```
 Delete file `metastore_db/dbex.lck` in the current directory.
 
+$~$
 
 # Cassandra Timeout
 https://github.com/bpn1/ingestion/issues/427
 
 Add `--conf spark.cassandra.output.throughput_mb_per_sec=0.4` as a parameter for `spark-submit` (works for 23 executors). If the error still occurs, decrease the value, otherwise you may increase it to accelerate the execution.
 
+$~$
 
 # SBT Console: `Error wrapping InputStream in GZIPInputStream: java.io.EOFException`
 https://stackoverflow.com/a/20362056
 
-
-
+$~$
 
 # IntelliJ IDEA misconfiguration
 `java.lang.NoClassDefFoundError: org/apache/spark/SparkContext` or `org.apache.spark.SparkException: A master URL must be set in your configuration`
