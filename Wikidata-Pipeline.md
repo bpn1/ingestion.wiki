@@ -2,21 +2,21 @@ The Wikdata pipeline describes the import of structured data from Wikidata. The 
 
 
 
-#Normalization
+# Normalization
 ## Import of the Wikidata dump
 [WikiDataImport](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/WikiDataImport.scala)
 * Parse Wikidata JSON dump
 * Convert parsed data to [Wikidata Entities](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/models/WikiDataEntity.scala)
 * Write Entities to Wikidata Table
 
-##Tagging of Entities
+## Tagging of Entities
 [TagEntities](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/TagEntities.scala)
 * Reade Wikidata entities from the database
 * Build tree of subclasses from provided Wikidata ids
 * Tag every instance of a subclass in that tree with the matching tag
 * Write this to column `instancetype` in the database
 
-##Resolving of Entities
+## Resolving of Entities
 [ResolveEntities](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/ResolveEntities.scala)
 * read from Cassandra
 * build map from WikiData ID to the corresponding label
