@@ -8,3 +8,7 @@ The `confidence` parameter has to be set to real number within the interval [0,1
 
 # Similarity Score
 The similarity score is represented by a nested value and describes the configuration for the computation of the similarity score. For each attribute which should be considered during the comparison of subjects, an attribute tag should created, containing the the name of the attribute, a weight representing the relevance and a list of similarity measures.
+
+***
+
+Next step [Data Merging](https://github.com/bpn1/ingestion/wiki/Data-Merging)
