@@ -96,20 +96,20 @@ enriches page scores and cosine similarities of given `FeatureEntries` with thei
 
 ## Classifier training
 **ClassifierTraining**
-trains a random forest classifier model with FeatureEntries and evaluates it using precision, recall and f-score.
+trains a `RandomForestModel` with `FeatureEntries` and evaluates it in terms of precision, recall and f-score.
 
 <br></br>
 
 
 ## Named entity linking
 **WikipediaReduction**
-reduces ParsedWikipediaArticles to relevant attributes for NEL.
+reduces each `ParsedWikipediaArticle` to its relevant attributes for NEL.
 
 **ArticleTrieSearch**
-finds trie aliases in NEL Articles using the trie and writes them to the same table.
+finds `TrieAliases` in `TrieAliasArticles` and writes them back to the same table.
 
 **TextNEL**
-classifies the trie aliases found in Articles by the ArticleTrieSearch and writes the positives as found entities to the same table.
+classifies the `TrieAliases` found in `TrieAliasArticles` by the `ArticleTrieSearch` and writes the positives as `foundentities` back to the same table.
 
 **HtmlGenerator**
 generates HTML from found links to named entities and their corresponding raw articles.
@@ -119,7 +119,7 @@ generates HTML from found links to named entities and their corresponding raw ar
 
 ## Relation Extraction
 **RelationSentenceParser**
-parses all Sentences with at least two entities from every Wikipedia article and puts them into an RDD.
+parses all `Sentences` with at least two entities from each Wikipedia article and writes them to the Cassandra.
 
 **RelationClassifier**
 todo
