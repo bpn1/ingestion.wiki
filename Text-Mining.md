@@ -124,5 +124,11 @@ generates HTML from found links to named entities and their corresponding raw ar
 **RelationSentenceParser**
 parses all `Sentences` with at least two entities from each Wikipedia article and writes them to the Cassandra.
 
+**CooccurrenceCounter**
+counts the cooccurrences in all sentences.
+
+**CooccurrenceExport**
+exports the cooccurrences to Neo4j CSV. (This is just for debugging and no necessary part of the pipeline.)
+
 **RelationClassifier**
 todo
