@@ -8,7 +8,7 @@ The result of the successive execution of all steps is then written to the 'subj
 
 # Data Sources
 The pipeline for each data sources can be found here:
-1. Implisense
-2. Wikidata
-3. DBpedia
+1. [Implisense](https://github.com/bpn1/ingestion/wiki/Implisense-Pipeline)
+2. [Wikidata](https://github.com/bpn1/ingestion/wiki/WikiData-Pipeline)
+3. [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
 4. Kompass
