@@ -8,5 +8,7 @@ After the data of the data source is saved to the database, they have to be tran
 
 The resulting subjects are then saved to a temporary table.
 
+***
+
 Next step [Duplicate Detection](https://github.com/bpn1/ingestion/wiki/Duplicate-Detection)
 
