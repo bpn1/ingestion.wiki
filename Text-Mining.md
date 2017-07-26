@@ -103,7 +103,7 @@ trains a `RandomForestModel` with `FeatureEntries` and evaluates it in terms of 
 
 ## Named entity linking
 **WikipediaReduction**
-reduces each `ParsedWikipediaArticle` to its relevant attributes for NEL.
+reduces each `ParsedWikipediaEntry` to its relevant attributes for NEL.
 
 **ArticleTrieSearch**
 finds `TrieAliases` in `TrieAliasArticles` and writes them back to the same table.
