@@ -1,7 +1,7 @@
 # Checksum Exception when uploading a file to HDFS
 Delete `<filename>.crc` in the local file system.
 
-$~$
+<br><br>
 
 # Spark program crashes due to lack of memory
 * Remove `.cache` from input file
