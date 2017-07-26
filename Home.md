@@ -1,4 +1,4 @@
-**Welcome to the Ingestion Wiki!**
+**Welcome to the Ingestion Wiki.**
 
 # General information
 * [Quick Intro (Bachelorpodium)](https://github.com/bpn1/ingestion/wiki/Quick-Intro-(Bachelorpodium))
