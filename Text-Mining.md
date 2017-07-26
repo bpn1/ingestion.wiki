@@ -99,3 +99,6 @@ generates HTML from found links to named entities and their corresponding raw ar
 ## Relation Extraction
 **RelationSentenceParser**
 parses all Sentences with at least two entities from every Wikipedia article and puts them into an RDD.
+
+**RelationClassifier**
+todo
