@@ -1,3 +1,4 @@
+# Steps
 The import of a structured data source consist of three distinct steps.
 
 1. [Normalization](https://github.com/bpn1/ingestion/wiki/Normalization)
