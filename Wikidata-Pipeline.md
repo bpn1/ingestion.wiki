@@ -3,11 +3,11 @@ The Wikdata pipeline describes the import of structured data from Wikidata. The 
 
 
 # Normalization
-1. [WikiDataImport](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/WikiDataImport.scala)
+1. [WikidataImport](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/WikidataImport.scala)
 2. [TagEntities](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/TagEntities.scala)
 3. [ResolveEntities](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/ResolveEntities.scala)
-4. [WikiDataDataLakeImport](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/WikiDataDataLakeImport.scala)
-5. [Finde Relations](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/FindRelations.scala)
+4. [WikidataDataLakeImport](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/WikidataDataLakeImport.scala)
+5. [Find Relations](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/wikidata/FindRelations.scala)
 
 # Duplicate Detection
 6. [Deduplication](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/deduplication/Deduplication.scala)
