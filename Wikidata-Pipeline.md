@@ -15,4 +15,8 @@ The Wikdata pipeline describes the import of structured data from Wikidata. The 
 
 # Data Merge
 7. [Merging](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/datamerge/Merging.scala)
-8. [MasterConnecting](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/datamerge/MasterConnecting.scala) 
+8. [MasterConnecting](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/datamerge/MasterConnecting.scala)
+
+***
+ 
+Next step [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
