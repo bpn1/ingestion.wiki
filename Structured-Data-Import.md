@@ -12,4 +12,4 @@ The pipeline for each data sources can be found here:
 1. [Implisense](https://github.com/bpn1/ingestion/wiki/Implisense-Pipeline)
 2. [Wikidata](https://github.com/bpn1/ingestion/wiki/WikiData-Pipeline)
 3. [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
-4. Kompass
+4. [Kompass](https://github.com/bpn1/ingestion/wiki/Kompass-Pipeline)
