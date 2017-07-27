@@ -1,5 +1,5 @@
 # Overview
-Entries in the `subject` are versioned on a per-attribute basis. This makes it possible to
+Entries in the `subject` table are versioned on a per-attribute basis. This makes it possible to
 * selectively reverse changes (single attributes, entities or whole table) to any previous value
 * only export data from certain datasources
 * find the program responsible for errors (easier debugging)
@@ -17,25 +17,6 @@ The type `version` is the core data structure for the history fields and represe
 * timestamp of the change
 * program that modified this attribute
 
-This is the CQL command used to create the `version` UDT:
-	create type datalake.version(
-		version timeuuid,
-		value list<text>,
-		validity map<text, text>,
-		datasources list<text>,
-		timestamp timestamp,
-		program text
-	);
-
 # `version` table
 The `version` table is used to identify the latest version of the datalake and can be used in the curation interface to display a history of processes that were run in the past.
 
-This is the CQL command used to create the `version` table:
-```
-	create table datalake.version(
-		version timeuuid primary key,
-		timestamp timestamp,
-		datasources list<text>,
-		program text
-	);
-```
