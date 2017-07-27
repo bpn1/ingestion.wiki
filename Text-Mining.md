@@ -1,7 +1,5 @@
 This page describes the jobs that constitute the text mining pipeline.
-
-# Overview
-[Visualiuation](https://docs.google.com/presentation/d/1KhNmbFrYCKe223mJjRMIJJ_CJPJX4Gk8sWdWcUwPlT4/edit?usp=sharing)
+[Visualization](https://docs.google.com/presentation/d/1KhNmbFrYCKe223mJjRMIJJ_CJPJX4Gk8sWdWcUwPlT4/edit?usp=sharing)
 
 <br></br>
 
