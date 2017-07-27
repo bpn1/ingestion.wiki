@@ -14,6 +14,8 @@
 * [Deduplication](https://github.com/bpn1/ingestion/wiki/Deduplication)
 * [Text Mining](https://github.com/bpn1/ingestion/wiki/Text-Mining)
 * [Curation Interface](https://github.com/bpn1/ingestion/wiki/Curation-Interface)
+* [Neo4j](https://github.com/bpn1/ingestion/wiki/Neo4j)
+* [Webapp](https://github.com/bpn1/ingestion/wiki/Webapp)
 
 <br></br>
 
