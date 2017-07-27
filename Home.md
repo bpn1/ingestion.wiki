@@ -12,7 +12,6 @@
 
 # Pipeline
 * [Structured Data Import](https://github.com/bpn1/ingestion/wiki/Structured-Data-Import)
-* [Deduplication](https://github.com/bpn1/ingestion/wiki/Deduplication)
 * [Text Mining](https://github.com/bpn1/ingestion/wiki/Text-Mining)
 * [Curation Interface](https://github.com/bpn1/curation/wiki)
 * [Neo4j](https://github.com/bpn1/ingestion/wiki/Neo4j)
