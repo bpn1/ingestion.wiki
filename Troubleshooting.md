@@ -51,14 +51,22 @@ Add `--conf spark.cassandra.output.throughput_mb_per_sec=0.4` as a parameter for
 <br><br>
 
 
-# SBT Console: `Error wrapping InputStream in GZIPInputStream: java.io.EOFException`
-https://stackoverflow.com/a/20362056
+# EOF Exception in SBT Console
+Error message: `Error wrapping InputStream in GZIPInputStream: java.io.EOFException`.
+
+[Solution.](https://stackoverflow.com/a/20362056)
 
 <br><br>
 
 
 # IntelliJ IDEA misconfiguration
-## `java.lang.NoClassDefFoundError: org/apache/spark/SparkContext` or `org.apache.spark.SparkException: A master URL must be set in your configuration`
+```
+java.lang.NoClassDefFoundError: org/apache/spark/SparkContext
+```
+or
+```
+org.apache.spark.SparkException: A master URL must be set in your configuration
+```
 Delete the `.idea` folder in the project directory.
 
 ## Scalatest tests do not start
