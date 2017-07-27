@@ -1,22 +1,27 @@
 **Welcome to the Ingestion Wiki.**
 
-# General information
+# General
 * [Quick Intro (Bachelorpodium)](https://github.com/bpn1/ingestion/wiki/Quick-Intro-(Bachelorpodium))
 * [Commit & PR Guidelines](https://github.com/bpn1/ingestion/wiki/Commit-&-PR-Guidelines)
 * [Versioning Scheme](https://github.com/bpn1/ingestion/wiki/Versioning-Scheme)
 * [Cassandra Tables](https://github.com/bpn1/ingestion/wiki/Cassandra-Tables)
 
-# Pipelines
+<br></br>
+
+
+# Pipeline
 * [Structured Data Import](https://github.com/bpn1/ingestion/wiki/Structured-Data-Import)
+* [Deduplication](https://github.com/bpn1/ingestion/wiki/Text-Mining)
 * [Text Mining](https://github.com/bpn1/ingestion/wiki/Text-Mining)
+* [Curation](https://github.com/bpn1/ingestion/wiki/Text-Mining)
 
-# Version Control
-* [Version Diffing](https://github.com/bpn1/ingestion/wiki/Version-Diffing)
+<br></br>
 
-# Documentation
-* [Milestones](https://docs.google.com/presentation/d/10UUHQUk7ZlXE_8ya2SqwfEgL0Ut3JdH3uxNNbJ5Ho9g/edit?usp=sharing)
 
 # How-tos
 * [Helpful Commands](https://github.com/bpn1/ingestion/wiki/Helpful-Commands)
 * [Spark Shell](https://github.com/bpn1/ingestion/wiki/Spark-Shell)
+* [Cassandra](https://github.com/bpn1/ingestion/wiki/Cassandra)
+* [Luigi](https://github.com/bpn1/ingestion/wiki/Luigi)
+* [Version Diffing](https://github.com/bpn1/ingestion/wiki/Version-Diffing)
 * [Troubleshooting](https://github.com/bpn1/ingestion/wiki/Troubleshooting)
