@@ -12,6 +12,4 @@ DBpediaRDD -> DataLakeImport -> Deduplikation
 * Read from Cassandra
 * Translate `case class DBpediaEntitiy` to `case class Subject`
 * Create new Version
-* Write Version and Subjects to Cassandra
-
-## Deduplikation
+* Write Version and `Subjects` to Cassandra
