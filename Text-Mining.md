@@ -91,6 +91,8 @@ calculates the cosine similarity (context score) for each pair of `Link` alias a
 **SecondOrderFeatureGenerator**
 enriches page scores and cosine similarities of given `FeatureEntries` with their respective second order feature values.
 
+**FeatureCsvExport** exports a sample of `FeatureEntries` as .csv file for eventual evaluation. (This is just for evaluation and no necessary part of the pipeline.)
+
 **TfidfProfiler**
 compares the performance of the context extraction and tf-idf computation of the Ingestion project with the implementation in the Spark MLlib. (This is just for evaluation and no necessary part of the pipeline.)
 
