@@ -14,6 +14,10 @@ The pipeline for each data sources can be found here:
 3. [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
 4. [Kompass](https://github.com/bpn1/ingestion/wiki/Kompass-Pipeline)
 
+# companies.jar
+This jar is needed for compilation. It is used for the transformation of new datasources into subjects (legal form extraction). It can be downloaded from `/home/bp2016n1/jars/companies.jar` on `sopedu`.
+
+
 ***
 
 Unstructured Data Import is documented [here](https://github.com/bpn1/ingestion/wiki/Text-Mining)
