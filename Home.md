@@ -26,6 +26,5 @@
 * [Spark Job Framework](https://github.com/bpn1/ingestion/wiki/Spark-Job-Framework)
 * [Cassandra](https://github.com/bpn1/ingestion/wiki/Cassandra)
 * [Luigi](https://github.com/bpn1/ingestion/wiki/Luigi)
-* [Neo4j Import](https://github.com/bpn1/ingestion/wiki/Neo4j-Import)
 * [Version Diffing](https://github.com/bpn1/ingestion/wiki/Version-Diffing)
 * [Troubleshooting](https://github.com/bpn1/ingestion/wiki/Troubleshooting)
