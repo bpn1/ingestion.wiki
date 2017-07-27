@@ -5,6 +5,7 @@
 * [Commit & PR Guidelines](https://github.com/bpn1/ingestion/wiki/Commit-&-PR-Guidelines)
 * [Versioning Scheme](https://github.com/bpn1/ingestion/wiki/Versioning-Scheme)
 * [Cassandra Tables](https://github.com/bpn1/ingestion/wiki/Cassandra-Tables)
+* [Curation Wiki](https://github.com/bpn1/curation/wiki)
 
 <br></br>
 
