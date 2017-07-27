@@ -1,6 +1,0 @@
-- isDuplicate
-  - confidence [0.0 .. 1.0]
-- slave
-  - confidence [0.0 .. 1.0]
-- master
-  - confidence [0.0 .. 1.0]
