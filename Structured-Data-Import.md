@@ -13,3 +13,7 @@ The pipeline for each data sources can be found here:
 2. [Wikidata](https://github.com/bpn1/ingestion/wiki/WikiData-Pipeline)
 3. [DBpedia](https://github.com/bpn1/ingestion/wiki/DBpedia-Pipeline)
 4. [Kompass](https://github.com/bpn1/ingestion/wiki/Kompass-Pipeline)
+
+***
+
+Unstructured Data Import is documented [here](https://github.com/bpn1/ingestion/wiki/Text-Mining)
