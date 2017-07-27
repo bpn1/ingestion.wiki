@@ -26,6 +26,9 @@ The nested configuration can look like this:
   ...
 </attribute>
 ```
+
+Another example can be found [here](https://github.com/bpn1/ingestion/blob/master/src/main/resources/configs/deduplication.xml)
+
 ***
 
 Next step [Data Merging](https://github.com/bpn1/ingestion/wiki/Data-Merging)
