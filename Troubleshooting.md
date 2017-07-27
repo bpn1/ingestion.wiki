@@ -3,26 +3,17 @@ Delete `<filename>.crc` in the local file system.
 
 <br><br>
 
+
 # Spark program crashes due to lack of memory
 * Remove `.cache` from input file
 * When using a shuffle operatur (e.g., `groupBy`, `reduceBy`, `repartition`), specify / increase the `numPartitions` parameter.
-  * More partitions => better parallelization, better memory partitioning
+  * More partitions &rarr; better parallelization, better memory partitioning
   * Number of partitions can be read via `.numPartitions`
 * Add `--executor-memory 19G` as a parameter for `spark-submit` or `-e 19` as parameter for `spark.sh`.
 * Add `--conf spark.storage.memoryFraction=0.4` as parameter for `spark-submit` (decreases the available main memory, increases the cache memory)
 
 <br><br>
 
-# `cqlsh` does not connect
-* Specify host name as first argument: `cqlsh odin01`
-* Specify user name: `cqlsh odin01 -u bp2016n1`
-
-<br><br>
-
-# View logs
-`yarn logs -applicationId <applicationId>`
-
-<br><br>
 
 # Spark Shell does not connect
 Error:
@@ -34,6 +25,20 @@ Delete file `metastore_db/dbex.lck` in the current directory.
 
 <br><br>
 
+
+# View log of Spark program
+`yarn logs -applicationId <applicationId> | less`
+
+<br><br>
+
+
+# `cqlsh` does not connect
+* Specify host name as first argument: `cqlsh odin01`
+* Specify user name: `cqlsh odin01 -u bp2016n1`
+
+<br><br>
+
+
 # Cassandra Timeout
 https://github.com/bpn1/ingestion/issues/427
 
@@ -41,10 +46,18 @@ Add `--conf spark.cassandra.output.throughput_mb_per_sec=0.4` as a parameter for
 
 <br><br>
 
+
+# `companies.jar` does not work
+[How to get the companies.jar to work](https://github.com/bpn1/ingestion/wiki/How-to-get-the-companies.jar-to-work)
+
+<br><br>
+
+
 # SBT Console: `Error wrapping InputStream in GZIPInputStream: java.io.EOFException`
 https://stackoverflow.com/a/20362056
 
 <br><br>
+
 
 # IntelliJ IDEA misconfiguration
 ## `java.lang.NoClassDefFoundError: org/apache/spark/SparkContext` or `org.apache.spark.SparkException: A master URL must be set in your configuration`
