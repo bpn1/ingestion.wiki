@@ -1,7 +1,7 @@
 The Kompass pipeline describes the import of structured data from Wikidata. The import follows the guidelines of the [Structured Data Import](https://github.com/bpn1/ingestion/wiki/Structured-Data-Import). All relevant Jobs are provided below and sorted by their execution order. Notice it is assumed that Implisense is already imported.
 
 # Normalization
-1. [KompassParse](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/kompass/KompassImport.scala)
+1. [KompassParse](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/kompass/KompassParse.scala)
 2. [KompassDataLakeImport](https://github.com/bpn1/ingestion/blob/master/src/main/scala/de/hpi/ingestion/dataimport/kompass/KompassDataLakeImport.scala)
 
 # Duplicate Detection
