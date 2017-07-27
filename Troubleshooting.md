@@ -32,13 +32,6 @@ Delete file `metastore_db/dbex.lck` in the current directory.
 <br><br>
 
 
-# `cqlsh` does not connect
-* Specify host name as first argument: `cqlsh odin01`
-* Specify user name: `cqlsh odin01 -u bp2016n1`
-
-<br><br>
-
-
 # Cassandra Timeout
 https://github.com/bpn1/ingestion/issues/427
 
