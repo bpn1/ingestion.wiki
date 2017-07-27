@@ -40,8 +40,11 @@ Add `--conf spark.cassandra.output.throughput_mb_per_sec=0.4` as a parameter for
 <br><br>
 
 
+# `companies.jar` is missing
+[Where to get the companies.jar.](https://github.com/bpn1/ingestion/wiki/Structured-Data-Import)
+
 # `companies.jar` does not work
-[How to get the companies.jar to work](https://github.com/bpn1/ingestion/wiki/How-to-get-the-companies.jar-to-work)
+[How to get the companies.jar to work.](https://github.com/bpn1/ingestion/wiki/How-to-get-the-companies.jar-to-work)
 
 <br><br>
 
