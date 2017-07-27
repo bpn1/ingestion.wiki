@@ -1,11 +1,20 @@
 This page describes the jobs that constitute the text mining pipeline.
-[Visualization](https://docs.google.com/presentation/d/1KhNmbFrYCKe223mJjRMIJJ_CJPJX4Gk8sWdWcUwPlT4/edit?usp=sharing)
+
+# Overview
+![](https://github.com/bpn1/ingestion/blob/547/textmining/feature/docs/diagrams/text_mining_pipeline/text_mining_pipeline.png)
 
 <br></br>
 
 
 # Preprocessing
-[Visualization](https://github.com/bpn1/ingestion/blob/master/docs/diagrams/text_mining_pipeline/preprocessing.pdf)
+## Overview
+![](https://github.com/bpn1/ingestion/blob/547/textmining/feature/docs/diagrams/text_mining_pipeline/preprocessing.png)
+
+<br></br>
+
+
+## Tables
+![](https://github.com/bpn1/ingestion/blob/547/textmining/feature/docs/diagrams/text_mining_pipeline/text_mining_tables.png)
 
 <br></br>
 
@@ -107,8 +116,6 @@ trains a `RandomForestModel` with `FeatureEntries` and evaluates it in terms of 
 
 
 # Named entity linking
-[Visualization](https://github.com/bpn1/ingestion/blob/master/docs/diagrams/text_mining_pipeline/nel.pdf)
-
 **WikipediaReduction**
 reduces each `ParsedWikipediaEntry` to its relevant attributes for NEL.
 
