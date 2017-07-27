@@ -1,21 +1,17 @@
-# Structure
-Data Scrumming -> Data enrichment -> Partitioning -> Similarity Measurements
-
-# Steps
-## Data Scrumming
+# Data Scrumming
 Normalization of attributes
 * Currency
 * Legal form
 * ...
 
-## Data enrichment
+# Data enrichment
 * Geolocation detection
 * Generic alias generation on basis of the company name
 * ...
 
-## Partitioning
+# Partitioning
 
-###Attributes
+## Attributes
 Partitioning on different possible features
 
 1. Sector/Industry
@@ -24,10 +20,10 @@ Partitioning on different possible features
 4. Ids
 5. (People)
 
-###Conventions
+## Conventions
 - Every Classifiers gets its own files
 - All Classifiers are in one dedicated dir & can be integrated in our system just by giving them into that dir
 - For every import source we will have a JSON/XML File with an info for every attribute like `{attributekey}:{Classifier}:{ImportSpecificConfidence}`
 
-## Similarity Measurements
+# Similarity Measures
 * Pairwise comparing
