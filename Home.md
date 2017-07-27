@@ -5,7 +5,6 @@
 * [Commit & PR Guidelines](https://github.com/bpn1/ingestion/wiki/Commit-&-PR-Guidelines)
 * [Versioning Scheme](https://github.com/bpn1/ingestion/wiki/Versioning-Scheme)
 * [Cassandra Tables](https://github.com/bpn1/ingestion/wiki/Cassandra-Tables)
-* [Curation Wiki](https://github.com/bpn1/curation/wiki)
 
 <br></br>
 
@@ -14,9 +13,9 @@
 * [Structured Data Import](https://github.com/bpn1/ingestion/wiki/Structured-Data-Import)
 * [Deduplication](https://github.com/bpn1/ingestion/wiki/Deduplication)
 * [Text Mining](https://github.com/bpn1/ingestion/wiki/Text-Mining)
-* [Curation Interface](https://github.com/bpn1/ingestion/wiki/Curation-Interface)
+* [Curation Interface](https://github.com/bpn1/curation/wiki)
 * [Neo4j](https://github.com/bpn1/ingestion/wiki/Neo4j)
-* [Webapp](https://github.com/bpn1/ingestion/wiki/Webapp)
+* [Webapp](https://github.com/bpn1/webapp/wiki)
 
 <br></br>
 
