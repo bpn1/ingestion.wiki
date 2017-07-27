@@ -1,4 +1,4 @@
-# Data Scrumming
+# Data Scrubbing
 Normalization of attributes
 * Currency
 * Legal form
