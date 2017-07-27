@@ -24,7 +24,7 @@
 * [Helpful Commands](https://github.com/bpn1/ingestion/wiki/Helpful-Commands)
 * [Spark Shell](https://github.com/bpn1/ingestion/wiki/Spark-Shell)
 * [Spark Job Framework](https://github.com/bpn1/ingestion/wiki/Spark-Job-Framework)
-* [Cassandra](https://github.com/bpn1/ingestion/wiki/Cassandra)
+* [Cassandra crash course](https://github.com/bpn1/ingestion/wiki/Cassandra-crash-course)
 * [Luigi](https://github.com/bpn1/ingestion/wiki/Luigi)
 * [Version Diffing](https://github.com/bpn1/ingestion/wiki/Version-Diffing)
 * [Troubleshooting](https://github.com/bpn1/ingestion/wiki/Troubleshooting)
