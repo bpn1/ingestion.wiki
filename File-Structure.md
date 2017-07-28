@@ -13,6 +13,9 @@ Contains local jars used as dependency and added to the fat jar. Currently only 
 ## luigi_pipeline
 Contains the Luigi source code.
 
+## mapbox
+Contains the Mapbox python component.
+
 ## project
 Contains sbt related files (added plugins and sbt version).
 
