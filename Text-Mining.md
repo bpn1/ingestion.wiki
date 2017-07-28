@@ -1,20 +1,20 @@
 This page describes the jobs that constitute the text mining pipeline.
 
 # Overview
-![](https://github.com/bpn1/ingestion/blob/547/textmining/feature/docs/diagrams/text_mining_pipeline/text_mining_pipeline.png)
+![](https://github.com/bpn1/ingestion/blob/master/docs/diagrams/text_mining_pipeline/text_mining_pipeline.png)
 
 <br></br>
 
 
 # Preprocessing
 ## Overview
-![](https://github.com/bpn1/ingestion/blob/547/textmining/feature/docs/diagrams/text_mining_pipeline/preprocessing.png)
+![](https://github.com/bpn1/ingestion/blob/master/docs/diagrams/text_mining_pipeline/preprocessing.png)
 
 <br></br>
 
 
 ## Tables
-![](https://github.com/bpn1/ingestion/blob/547/textmining/feature/docs/diagrams/text_mining_pipeline/text_mining_tables.png)
+![](https://github.com/bpn1/ingestion/blob/master/docs/diagrams/text_mining_pipeline/text_mining_tables.png)
 
 <br></br>
 
