@@ -142,4 +142,4 @@ counts the cooccurrences in all sentences.
 exports the cooccurrences to Neo4j CSV. (This is just for debugging and no necessary part of the pipeline.)
 
 **RelationClassifier**
-todo
+trains a classifier on the relations from DBpedia.
