@@ -2,7 +2,7 @@
 Use the `spark.sh` script to start a Spark job or a job pipeline.
 Examples:
 ```
-spark.sh -m yarn -c de.hpi.ingestion.deduplication -e 20 ingestion_master.jar deduplication_kompass.xml
+spark.sh -m yarn -c de.hpi.ingestion.deduplication.Deduplication -e 20 ingestion_master.jar deduplication_kompass.xml
 spark.sh -m shell -e 4 ingestion_master.jar
 ```
 For an explanation of all options use `spark.sh -h`.
