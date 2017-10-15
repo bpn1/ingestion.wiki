@@ -23,8 +23,4 @@ conf.config
 - `tokenizer`: sets the tokeniser used by the TermFrequencyCounter. Can be up to three options (tokenizer, stop words, stemming). An example call would be: `--tokenizer CleanCoreNLPTokenizer true true`.
 - `toReduced`: sets whether or not the LinkAnalysis writes to the reduced columns. This option is used by the ReducedLinkAnalysis
 - `restoreVersion`: sets the version to which the subject table is restored (used by the the VersionRestore Job)
-- `diffVersions`: sets the versions to diff in the VersionDiff Job. Must be exactly two versions.
-An example call would be:
-`
---diffVersions  7b410340-243e-11e7-937a-ad9adce5e136 f44df8b0-2425-11e7-aec2-2d07f82c7921
-`
+- `diffVersions`: sets the versions to diff in the VersionDiff Job. Must be exactly two versions. An example call would be: `--diffVersions  7b410340-243e-11e7-937a-ad9adce5e136 f44df8b0-2425-11e7-aec2-2d07f82c7921`
